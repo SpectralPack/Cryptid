@@ -2008,7 +2008,7 @@ return {
 				text = {
 					"{X:talisman_emult,C:white}^#1#{} Mult if",
 					"played cards are scored",
-					"{C:attention}#2#{} or fewer times",
+					"{C:attention}#2#{} or fewer times this hand",
 				},
 			},
 			j_cry_familiar_currency = {
