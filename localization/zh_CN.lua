@@ -2195,7 +2195,7 @@ return {
 			j_cry_loopy = {
 				name = "循环",
 				text = {
-					"本回合中每出售一张{C:attention}欢愉{}",
+					"本回合中每出售一张{C:attention}开心{}",
 					"{C:attention}小丑{}，",
 					"所有小丑{C:attention}重新触发{}一次",
 					"{C:inactive}(当前为{}{C:attention:} #1#{}{C:inactive} 次重新触发){}",
