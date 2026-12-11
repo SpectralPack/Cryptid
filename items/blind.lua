@@ -993,7 +993,7 @@ local landlord = {
 	attributes = { "joker", "modify_card", "sticker", "lose_economy" },
 }
 
---It seems Showdown blind order is seperate from normal blind collection order? convenient for me at least
+--It seems Showdown blind order is separate from normal blind collection order? convenient for me at least
 --Nvm they changed it
 local lavender_loop = {
 	dependencies = {
