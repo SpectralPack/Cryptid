@@ -1,6 +1,6 @@
 --TIP!!! for coding exotics, make sure you know which layer corresponds to which value!
 --The Normal pos correponds to the background. use this for the layer that goes all the way in the back!
---The soul_pos = {blahblahblah, extra = {blahblahblah}} correspomds to the other two layers. the value in the extra table is for the layer that goes in the middle, and the other value is the one that goes all the way in the front
+--The soul_pos = {blahblahblah, extra = {blahblahblah}} correspomds (<-- is that an m reference) to the other two layers. the value in the extra table is for the layer that goes in the middle, and the other value is the one that goes all the way in the front
 local gateway = {
 	dependencies = {
 		items = {
@@ -1335,6 +1335,7 @@ local duplicare = {
 				ref_table = card.ability.extra,
 				ref_value = "Xmult",
 				scalar_value = "Xmult_mod",
+				message_delay = 0.1,
 			})
 			return nil, true
 		end
