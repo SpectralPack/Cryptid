@@ -855,11 +855,19 @@ local boredom = {
 	end,
 	atlas = "atlasepic",
 	calculate = function(self, card, context)
+		if context.before then -- Maybe reset in more contexts; not very tested
+			card.ability.copying_joker_key = nil
+		end
+		if context.blueprint_card then
+			context.blueprint_card.ability.copying_joker_key = self.key
+		end
 		if
 			context.retrigger_joker_check
 			and not context.retrigger_joker
 			and context.other_card.ability
 			and not (context.other_card.config and context.other_card.config.center_key == self.key)
+			-- Do not retrigger copiers of self or other Boredom
+			and context.other_card.ability.copying_joker_key ~= self.key
 		then
 			if SMODS.pseudorandom_probability(card, "cry_boredom_joker", 1, card.ability.extra.odds, "Boredom") then
 				return {
